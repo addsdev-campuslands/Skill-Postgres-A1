@@ -183,3 +183,13 @@ INSERT INTO miscompras.compras_productos (id_compra, id_producto, cantidad, tota
  (SELECT id_producto FROM miscompras.productos WHERE nombre='Mermelada fresa 300g'), 2, 15000.00, 1),
 ((SELECT id_compra FROM miscompras.compras WHERE id_cliente='CC1004' AND fecha='2025-08-05 13:50:00'),
  (SELECT id_producto FROM miscompras.productos WHERE nombre='Café de Colombia 500g'), 1, 28000.00, 1);
+
+
+INSERT INTO miscompras.compras (id_cliente, fecha, medio_pago, comentario, estado) VALUES
+('CC1001', '2025-08-20 10:15:23', 'T', 'Compra semanal de Adrian','A');
+
+INSERT INTO miscompras.compras_productos (id_compra, id_producto, cantidad, total, estado) VALUES
+ (13,4, 2, 56000.00, 1),
+ (13,3, 2, 56000.00, 1);
+
+ SELECT * FROM miscompras.compras_productos;
